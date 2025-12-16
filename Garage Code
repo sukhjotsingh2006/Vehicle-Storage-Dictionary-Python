@@ -1,0 +1,25 @@
+print("=" * 40)
+print("🚗  CAR DETAILS ENTRY SYSTEM  🚗")
+print("=" * 40)
+
+car = {}
+
+car["brand"] = input("🔹 Enter car brand        : ")
+car["model"] = input("🔹 Enter car model        : ")
+car["year"] = input("🔹 Enter manufacturing year: ")
+car["color"] = input("🔹 Enter car color        : ")
+car["fuel_type"] = input("🔹 Enter fuel type        : ")
+car["transmission"] = input("🔹 Enter transmission     : ")
+
+print("\n" + "=" * 40)
+print("✅  CAR DETAILS SAVED SUCCESSFULLY")
+print("=" * 40)
+
+print(f"🚘 Brand        : {car['brand']}")
+print(f"🚘 Model        : {car['model']}")
+print(f"🚘 Year         : {car['year']}")
+print(f"🚘 Color        : {car['color']}")
+print(f"🚘 Fuel Type    : {car['fuel_type']}")
+print(f"🚘 Transmission : {car['transmission']}")
+
+print("=" * 40)
